@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: wisecow:1.3
+          image: ghcr.io/ksanthusanthu14-cyber/accuknox-devops-assessment:f06b3ad
           imagePullPolicy: IfNotPresent
           ports:
             - name: http

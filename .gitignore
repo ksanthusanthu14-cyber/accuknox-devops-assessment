@@ -17,3 +17,8 @@ logs/
 
 # Local response files
 response
+# Local Kubernetes troubleshooting files
+*-patch.json
+
+# Local TLS certificates
+*.crt
