@@ -1,0 +1,19 @@
+# TLS certificates and private keys
+certs/
+*.key
+*.pem
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+
+# Runtime logs
+logs/
+
+# Local response files
+response

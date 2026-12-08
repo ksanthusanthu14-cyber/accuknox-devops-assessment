@@ -1,0 +1,10 @@
+.git
+.github
+README.md
+LICENSE
+*.log
+certs/
+*.key
+*.pem
+.env
+.env.*
